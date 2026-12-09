@@ -1,0 +1,227 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280">
+  <defs>
+    <!-- Background gradient -->
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0f172a"/>
+      <stop offset="50%" style="stop-color:#1e1b4b"/>
+      <stop offset="100%" style="stop-color:#0f172a"/>
+    </linearGradient>
+    
+    <!-- Title gradient -->
+    <linearGradient id="titleGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#f8fafc"/>
+      <stop offset="50%" style="stop-color:#60a5fa"/>
+      <stop offset="100%" style="stop-color:#a78bfa"/>
+    </linearGradient>
+    
+    <!-- Subtitle gradient -->
+    <linearGradient id="subtitleGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#94a3b8"/>
+      <stop offset="100%" style="stop-color:#64748b"/>
+    </linearGradient>
+    
+    <!-- Animated flow gradient -->
+    <linearGradient id="flowGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#3b82f6;stop-opacity:0"/>
+      <stop offset="50%" style="stop-color:#3b82f6;stop-opacity:0.6"/>
+      <stop offset="100%" style="stop-color:#3b82f6;stop-opacity:0"/>
+      <animate attributeName="x1" values="-1;0;1" dur="3s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="0;1;2" dur="3s" repeatCount="indefinite"/>
+    </linearGradient>
+    
+    <!-- Pulse gradient for cards -->
+    <radialGradient id="pulseGradient" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#3b82f6;stop-opacity:0.3"/>
+      <stop offset="100%" style="stop-color:#1e1b4b;stop-opacity:0"/>
+      <animate attributeName="r" values="0;0.5;0" dur="2s" repeatCount="indefinite"/>
+    </radialGradient>
+    
+    <!-- Glow filter for text -->
+    <filter id="textGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    
+    <!-- Soft glow for shapes -->
+    <filter id="softGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    
+    <!-- Pattern for subtle texture -->
+    <pattern id="gridPattern" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(96,165,250,0.03)" stroke-width="0.5"/>
+    </pattern>
+    
+    <!-- Floating particles animation -->
+    <style>
+      @keyframes float {
+        0%, 100% { transform: translateY(0) translateX(0); opacity: 0.3; }
+        25% { transform: translateY(-20px) translateX(10px); opacity: 0.6; }
+        50% { transform: translateY(-10px) translateX(-5px); opacity: 0.4; }
+        75% { transform: translateY(-30px) translateX(15px); opacity: 0.5; }
+      }
+      @keyframes pulse {
+        0%, 100% { opacity: 0.2; }
+        50% { opacity: 0.5; }
+      }
+      @keyframes slide {
+        0% { transform: translateX(-100%); }
+        100% { transform: translateX(100%); }
+      }
+    </style>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="1200" height="280" fill="url(#bgGradient)"/>
+  <rect width="1200" height="280" fill="url(#gridPattern)"/>
+  
+  <!-- Animated flowing line across the top -->
+  <path d="M0,40 Q300,20 600,40 T1200,40" fill="none" stroke="url(#flowGradient)" stroke-width="2" filter="url(#softGlow)">
+    <animate attributeName="d" 
+      values="M0,40 Q300,20 600,40 T1200,40;M0,40 Q300,50 600,40 T1200,40;M0,40 Q300,20 600,40 T1200,40" 
+      dur="4s" repeatCount="indefinite"/>
+  </path>
+  
+  <!-- Animated flowing line across the bottom -->
+  <path d="M0,240 Q300,260 600,240 T1200,240" fill="none" stroke="url(#flowGradient)" stroke-width="1.5" filter="url(#softGlow)" opacity="0.6">
+    <animate attributeName="d" 
+      values="M0,240 Q300,260 600,240 T1200,240;M0,240 Q300,230 600,240 T1200,240;M0,240 Q300,260 600,240 T1200,240" 
+      dur="5s" repeatCount="indefinite"/>
+  </path>
+  
+  <!-- Floating geometric shapes (cards/pills) - background decorative elements -->
+  <!-- Shape 1: Rounded rectangle floating left -->
+  <g filter="url(#softGlow)" opacity="0.4">
+    <rect x="50" y="80" width="120" height="60" rx="12" fill="#1e293b" stroke="#3b82f6" stroke-width="1">
+      <animate attributeName="y" values="80;60;80" dur="6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.3;0.5;0.3" dur="6s" repeatCount="indefinite"/>
+    </rect>
+    <text x="110" y="115" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" fill="#60a5fa" font-weight="600">HRIS</text>
+    <text x="110" y="130" text-anchor="middle" font-family="system-ui, sans-serif" font-size="8" fill="#94a3b8">Core</text>
+  </g>
+  
+  <!-- Shape 2: Hexagon floating center-left -->
+  <g filter="url(#softGlow)" opacity="0.35">
+    <polygon points="300,100 350,80 400,100 400,140 350,160 300,140" fill="#1e293b" stroke="#a78bfa" stroke-width="1">
+      <animate attributeName="points" values="300,100 350,80 400,100 400,140 350,160 300,140;300,90 350,70 400,90 400,130 350,150 300,130;300,100 350,80 400,100 400,140 350,160 300,140" dur="7s" repeatCount="indefinite"/>
+    </polygon>
+    <text x="350" y="115" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" fill="#a78bfa" font-weight="600">ATS</text>
+    <text x="350" y="130" text-anchor="middle" font-family="system-ui, sans-serif" font-size="8" fill="#94a3b8">Recruit</text>
+  </g>
+  
+  <!-- Shape 3: Circle floating center -->
+  <g filter="url(#softGlow)" opacity="0.3">
+    <circle cx="600" cy="120" r="35" fill="#1e293b" stroke="#22d3ee" stroke-width="1">
+      <animate attributeName="r" values="35;28;35" dur="5s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="120;100;120" dur="5s" repeatCount="indefinite"/>
+    </circle>
+    <text x="600" y="118" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#22d3ee" font-weight="700">👥</text>
+    <text x="600" y="138" text-anchor="middle" font-family="system-ui, sans-serif" font-size="8" fill="#94a3b8">People</text>
+  </g>
+  
+  <!-- Shape 4: Rounded rectangle floating center-right -->
+  <g filter="url(#softGlow)" opacity="0.4">
+    <rect x="800" y="90" width="140" height="50" rx="10" fill="#1e293b" stroke="#f59e0b" stroke-width="1">
+      <animate attributeName="y" values="90;70;90" dur="5.5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.3;0.5;0.3" dur="5.5s" repeatCount="indefinite"/>
+    </rect>
+    <text x="870" y="118" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" fill="#f59e0b" font-weight="600">PAYROLL</text>
+    <text x="870" y="132" text-anchor="middle" font-family="system-ui, sans-serif" font-size="8" fill="#94a3b8">Comp</text>
+  </g>
+  
+  <!-- Shape 5: Diamond floating right -->
+  <g filter="url(#softGlow)" opacity="0.35">
+    <polygon points="1050,110 1100,80 1150,110 1100,140" fill="#1e293b" stroke="#10b981" stroke-width="1">
+      <animate attributeName="points" values="1050,110 1100,80 1150,110 1100,140;1050,100 1100,70 1150,100 1100,130;1050,110 1100,80 1150,110 1100,140" dur="6.5s" repeatCount="indefinite"/>
+    </polygon>
+    <text x="1100" y="115" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" fill="#10b981" font-weight="600">PTO</text>
+    <text x="1100" y="130" text-anchor="middle" font-family="system-ui, sans-serif" font-size="8" fill="#94a3b8">Leave</text>
+  </g>
+  
+  <!-- Small floating particles -->
+  <g opacity="0.4">
+    <circle cx="100" cy="180" r="3" fill="#60a5fa">
+      <animate attributeName="cy" values="180;160;180" dur="4s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="100;110;100" dur="4s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.2;0.6;0.2" dur="4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="200" cy="200" r="2" fill="#a78bfa">
+      <animate attributeName="cy" values="200;180;200" dur="3.5s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="200;210;200" dur="3.5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.2;0.5;0.2" dur="3.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="450" cy="190" r="2.5" fill="#22d3ee">
+      <animate attributeName="cy" values="190;170;190" dur="4.5s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="450;460;450" dur="4.5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.15;0.5;0.15" dur="4.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="700" cy="185" r="3" fill="#f59e0b">
+      <animate attributeName="cy" values="185;165;185" dur="3.8s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="700;710;700" dur="3.8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.2;0.55;0.2" dur="3.8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="950" cy="195" r="2" fill="#10b981">
+      <animate attributeName="cy" values="195;175;195" dur="4.2s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="950;960;950" dur="4.2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.15;0.5;0.15" dur="4.2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1100" cy="185" r="2.5" fill="#ec4899">
+      <animate attributeName="cy" values="185;165;185" dur="3.7s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="1100;1110;1100" dur="3.7s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.2;0.5;0.2" dur="3.7s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  
+  <!-- Connection lines between shapes (subtle animated) -->
+  <g stroke="rgba(96,165,250,0.1)" stroke-width="1" stroke-dasharray="5,10">
+    <line x1="170" y1="110" x2="280" y2="110">
+      <animate attributeName="stroke-dashoffset" values="0;30;0" dur="3s" repeatCount="indefinite"/>
+    </line>
+    <line x1="420" y1="110" x2="565" y2="110">
+      <animate attributeName="stroke-dashoffset" values="0;30;0" dur="3s" repeatCount="indefinite"/>
+    </line>
+    <line x1="635" y1="110" x2="780" y2="110">
+      <animate attributeName="stroke-dashoffset" values="0;30;0" dur="3s" repeatCount="indefinite"/>
+    </line>
+    <line x1="940" y1="110" x2="1030" y2="110">
+      <animate attributeName="stroke-dashoffset" values="0;30;0" dur="3s" repeatCount="indefinite"/>
+    </line>
+  </g>
+  
+  <!-- Main Title - FOREGROUND -->
+  <text x="600" y="95" text-anchor="middle" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="42" font-weight="800" fill="url(#titleGradient)" filter="url(#textGlow)" letter-spacing="-0.5px">
+    Awesome Small &amp; Mid-Market HRIS
+  </text>
+  
+  <!-- Subtitle - FOREGROUND -->
+  <text x="600" y="135" text-anchor="middle" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="400" fill="url(#subtitleGradient)" letter-spacing="0.3px">
+    Curated SaaS Platforms &amp; Open-Source Projects for Modern HR Teams
+  </text>
+  
+  <!-- Version/Date badge - FOREGROUND -->
+  <g>
+    <rect x="520" y="150" width="160" height="28" rx="14" fill="rgba(30,41,59,0.8)" stroke="#3b82f6" stroke-width="1" filter="url(#softGlow)"/>
+    <text x="600" y="170" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#60a5fa">v2.0 • December 2026</text>
+  </g>
+  
+  <!-- Bottom accent line -->
+  <line x1="200" y1="260" x2="1000" y2="260" stroke="rgba(96,165,250,0.2)" stroke-width="1">
+    <animate attributeName="stroke-dasharray" values="0,800;800,0;0,800" dur="4s" repeatCount="indefinite"/>
+  </line>
+  
+  <!-- Small indicators at bottom -->
+  <g font-family="system-ui, sans-serif" font-size="9" fill="#64748b" text-anchor="middle">
+    <text x="250" y="275">🏢 10+ SaaS</text>
+    <text x="450" y="275">⭐ 25+ Open Source</text>
+    <text x="650" y="275">📊 Market Overview</text>
+    <text x="850" y="275">🔧 Stack Builder</text>
+    <text x="1050" y="275">🤝 Community</text>
+  </g>
+</svg>
