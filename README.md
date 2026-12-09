@@ -4,7 +4,7 @@
 
 [![Awesome](https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github)](https://github.com/ishandutta2007/Awesome-Awesome-Awesome)
 [![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/jc4xtF58Ve)
-[![GitHub Stars](https://img.shields.io/github/stars/ishandutta2007/Awesome-Small-Mid-Market-HRIS?style=flat-square&logo=github&logoColor=white&color=gold)](https://github.com/ishandutta2007/Awesome-Small-Mid-Market-HRIS/stargazers)
+[![GitHub_Stars](https://img.shields.io/github/stars/ishandutta2007/Awesome-Small-Mid-Market-HRIS?style=flat-square&logo=github&logoColor=white&color=gold)](https://github.com/ishandutta2007/Awesome-Small-Mid-Market-HRIS/stargazers)
 [![GitHub Forks](https://img.shields.io/github/forks/ishandutta2007/Awesome-Small-Mid-Market-HRIS?style=flat-square&logo=github&logoColor=white&color=blue)](https://github.com/ishandutta2007/Awesome-Small-Mid-Market-HRIS/fork)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green?style=flat-square)](LICENSE)
 [![Last Updated](https://img.shields.io/badge/Last%20Updated-December%202026-blue?style=flat-square)](README.md)
@@ -44,7 +44,7 @@ The **Small & Mid-Market HRIS sector** is estimated at **$25-30B globally (2024)
 
 ## Open-Source GitHub Projects ⭐
 
-| Project | Stars | Description |
+| Project | GitHub_Stars | Description |
 |---------|-------|-------------|
 | **[Frappe HR (ERPNext)](https://github.com/frappe/hrms)** | [![GitHub Repo stars](https://img.shields.io/github/stars/frappe/hrms?style=social)](https://github.com/frappe/hrms/stargazers) | Comprehensive open-source HR & payroll on Frappe Framework: employee lifecycle, leave, attendance, shifts, expenses, payroll |
 | **[Odoo (HR, Time Off, Attendance & Appraisals)](https://github.com/odoo/odoo)** | [![GitHub Repo stars](https://img.shields.io/github/stars/odoo/odoo?style=social)](https://github.com/odoo/odoo/stargazers) | Modular business suite: employee directories, org charts, PTO approvals, timesheets, recruitment, expenses |
@@ -69,7 +69,7 @@ The **Small & Mid-Market HRIS sector** is estimated at **$25-30B globally (2024)
 
 ### Additional Strong Open-Source Options 🔧
 
-| Project | Stars | Description |
+| Project | GitHub_Stars | Description |
 |---------|-------|-------------|
 | **[Akaunting](https://github.com/akaunting/akaunting)** | [![GitHub Repo stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social)](https://github.com/akaunting/akaunting/stargazers) | Lightweight free open-source SMB accounting: vendor bills, expenses, basic payroll bookkeeping |
 | **[Cal.com](https://github.com/calcom/cal.com)** | [![GitHub Repo stars](https://img.shields.io/github/stars/calcom/cal.com?style=social)](https://github.com/calcom/cal.com/stargazers) | Open-source scheduling: interview scheduling, round-robin panels, internal 1-on-1 booking |
@@ -80,7 +80,7 @@ The **Small & Mid-Market HRIS sector** is estimated at **$25-30B globally (2024)
 | **[Tryton](https://github.com/tryton/tryton)** | [![GitHub Repo stars](https://img.shields.io/github/stars/tryton/tryton?style=social)](https://github.com/tryton/tryton/stargazers) | Modular ERP with HR, payroll, timesheet, project management modules |
 | **[OpenEMR](https://github.com/openemr/openemr)** | [![GitHub Repo stars](https://img.shields.io/github/stars/openemr/openemr?style=social)](https://github.com/openemr/openemr/stargazers) | Open-source EMR with patient/employee management (healthcare HR) |
 
-> **Sorting:** Descending by GitHub stars (popularity/community traction). Star badges link to each repo's stargazers page. Style=social badges show live counts.
+> **Sorting:** Descending by GitHub_Stars (popularity/community traction). Stars_Badges link to each repo's stargazers page. Style=social badges show live counts.
 
 ---
 
